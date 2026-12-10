@@ -7,7 +7,6 @@ Cyber Security student at Teesside University London with a growing interest in 
 ## 🔭 What I'm working on
 
 - **HoneyNest**: designing an in-house network honeypot that attracts attackers and logs their activity (System Design module)
-- **Dual Force Idle**: a tower-defence game in Roblox (Luau) with a server-authoritative economy to prevent cheating <!-- DELETE this line if the game isn't on GitHub -->
 - Learning SQL Server: building a relational database with test data and documented queries
 - Practising system design with UML (use case, sequence, class and ER diagrams)
 
@@ -23,15 +22,10 @@ Cyber Security student at Teesside University London with a growing interest in 
 
 ## 🎓 Education
 
-**BSc Cyber Security**, Teesside University London (20XX–20XX) <!-- REPLACE 20XX with your real start and end years -->
+**BSc Cyber Security**, Teesside University London (2026–2029) 
 
 Modules include system design, UML modelling, SQL databases and data protection legislation.
 
-<!-- EXPERIENCE: if you've had any job (even outside tech), remove these comment markers and fill it in. Otherwise leave as is; it won't show.
-## 💼 Experience
-
-- **[Job title]**, [Employer] ([dates]): [one line on a transferable skill, e.g. teamwork, handling customer data, working to deadlines]
--->
 
 ## 🤝 Communities
 
