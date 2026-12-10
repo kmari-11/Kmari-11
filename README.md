@@ -3,9 +3,6 @@
 Cyber Security student at Teesside University London with a growing interest in secure software design, data protection and Python programming. I'm building real projects alongside my studies to turn security principles into practice.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![draw.io](https://img.shields.io/badge/draw.io-F08705?logo=diagramsdotnet&logoColor=white)
 
 ## 🔭 What I'm working on
 
