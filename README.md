@@ -13,7 +13,7 @@ Cyber Security student at Teesside University London with a growing interest in 
 ## 🛠️ Skills
 
 - **Languages:** Python, SQL (T-SQL)
-- **Tools:** Git & GitHub, draw.io, SQL Server
+- **Tools:** Git & GitHubSQL Server
 - **Security & design:** UML modelling, MoSCoW requirements, GDPR & data protection basics
 
 ## 🚀 Featured projects
